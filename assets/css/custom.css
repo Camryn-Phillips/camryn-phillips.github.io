@@ -147,3 +147,14 @@ ul.contact-links .icon {
 		font-size: 1.1rem;
 	}
 }
+
+#lightbox p:empty {
+	display: none;
+}
+
+/* Wide-strip crop for header images */
+.image.main.strip img {
+	aspect-ratio: 2.4 / 1;
+	object-fit: cover;
+	object-position: 50% 50%;
+}
